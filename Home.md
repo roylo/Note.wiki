@@ -1,2 +1,2 @@
-[[Storm vs. Spark|StormVSSpark]]
-[[Storm Learning!|StromLearning]]
+- [[Storm vs. Spark|StormVSSpark]]
+- [[Storm Learning!|StromLearning]]

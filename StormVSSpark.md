@@ -11,7 +11,6 @@
 
 # Strom:
 - task-parallelism
-
 > In a multiprocessor system, task parallelism is achieved when each processor executes a different thread (or process) on the same or different data. The threads may execute the same or different code. In the general case, different execution threads communicate with one another as they work. Communication usually takes place by passing data from one thread to the next as part of a workflow.
    Task parallelism emphasizes the distributed (parallelized) nature of the processing (i.e. threads), as opposed to the data (data parallelism). 
     
@@ -34,6 +33,7 @@ Storm, on the other hand, requires ZooKeeper to be properly installed and runnin
 ### Processing Models
 Comparing Apache Storm and Apache Spark’s Streaming, turns out to be a bit challenging. One is a true stream processing engine that can do micro-batching, the other is a batch processing engine which micro-batches, but cannot perform streaming in the strictest sense.
 
+# Side by Side Comparison
 |                                  | Strom                                                                            | Spark                                                                         |
 |----------------------------------|----------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 | processing model                 | record-at-a-time                                                                 | micro batches                                                                 |

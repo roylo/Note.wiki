@@ -88,3 +88,4 @@ _collector.emit(anchors, new Values(1, 2, 3));
 ``` 
 也可以指定多個 tuple 當做 anchored, 當這種 output tuple failed, 會導致多個 tuple 重新 replay
 - 所以的 tuple 都必須被 `ack` 或是 `fail`, storm 會在 memory tracking tuple, 如果沒有 ack/fail, 最終會導致 OOM.
+- `BaseBasicBolt` 會自動做 anchored, 並在 execute 執行完後 ack

@@ -34,3 +34,6 @@
 
 ### Guaranteeing Message Processing
 [[See Details|Guaranteeing Message Processing]]
+
+### Common topology patterns
+[Reference](http://storm.apache.org/documentation/Common-patterns.html)

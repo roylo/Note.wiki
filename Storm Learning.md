@@ -33,4 +33,4 @@
  - `ack` 和 `fail` 只有 reliable spout 會呼叫
 
 ### Guaranteeing Message Processing
-[[See Details]]
+[[See Details|Guaranteeing Message Processing]]

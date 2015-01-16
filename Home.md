@@ -1,6 +1,6 @@
 # My Learning Note
 - [[Storm vs. Spark|Storm VS Spark]]
-- [[Storm Learning!|Strom Learning]]
+- [[Storm Learning!|Storm Learning]]
 
 # Tool Doc
 - [[Redis 大全|Redis]]

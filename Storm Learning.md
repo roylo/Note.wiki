@@ -31,3 +31,19 @@
  - `ack` : 當 spout 發現 emit 的 tuple 被 topology 成功 process 之後呼叫
  - `fail` : 當 spout 發現 emit 的 tuple 處理失敗時呼叫
  - `ack` 和 `fail` 只有 reliable spout 會呼叫
+
+### Guaranteeing Message Processing
+- Storm 保證所有被 spout emit 出來的 msg 都會被 topology **"fully processed"**
+- 何謂 "fully processed" 呢?
+ - 例如下圖, 一個 sentence 從 spout emit 出來, 會產生很多 tuple, fully processed 代表 tree 被完全展開, 而且每一個 tuple message 都被處理過.
+ - 假設沒有在一段時間內被 fully processed, 該 tuple 就會被判定是 failed. Config.TOPOLOGY_MESSAGE_TIMEOUT_SECS 可以調整 timeout 時間, defaults 是 30 seconds.
+
+![tuple_tree](https://storm.apache.org/documentation/images/tuple_tree.png)
+
+- 每個 spout 發出的 tuple 都會 assign 一個 msgId, 之後用來辨識這個 tuple.
+- 當 storm 判定這個 tuple 已經被 fully processed, 會 call spout 的 `ack`, 告知該 tuple 已經被處理完成
+- 當 storm 發現 tuple timeout, 則會 call spout 的 `fail`
+- storm call `ack` 或 `fail` 會是在產生該 tuple 的同一個 task 上, 不會 call 倒不是產生該 tuple 的 spout task 
+- 以 spout source 是 KestrelQueue 為例:
+ 1. storm 透過 `nextTuple` 跟 spout 要下一個 tuple
+ 1. spout 透過 `open` method 從 kestrel queue 拿到一筆 record 

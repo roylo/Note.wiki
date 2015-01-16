@@ -46,4 +46,6 @@
 - storm call `ack` 或 `fail` 會是在產生該 tuple 的同一個 task 上, 不會 call 倒不是產生該 tuple 的 spout task 
 - 以 spout source 是 KestrelQueue 為例:
  1. storm 透過 `nextTuple` 跟 spout 要下一個 tuple
- 1. spout 透過 `open` method 從 kestrel queue 拿到一筆 record 
+ 1. 當 storm 從 kestrel 拿出一筆 record, 會把 record state 標注為 "pending", 此時並沒有將 record 從 queue 中移除. 標注為 pending 的 record 不會再發給其他 consumer
+ 1. 當 storm 成功 fully processed record 之後, spout ack 被 called, 這時才從 kestrel queue 中移除
+ 1. 若是 storm call fail, 該 record 則重新放回 queue 中

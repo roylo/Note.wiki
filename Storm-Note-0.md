@@ -1,5 +1,3 @@
-Storm Learning
-==============
 Environment Setup
 -----------------
 #### Install `lein 2`

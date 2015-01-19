@@ -1,11 +1,11 @@
-# 2015-01-19
+# 2015-01-19 (一)
 ### Goal
 - 測試 ios app remove 沒有問題
 - deploy storm 上 cluster
 - demo app
  - 想一個主題, 可以幫助目前的 project
 
-# 2015-01-16
+# 2015-01-16 (五)
 ### Goal
 - 了解 Storm 的 message 傳送機制
  - 看 java code

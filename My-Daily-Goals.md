@@ -13,6 +13,7 @@
  - 可以完整講解
 - 簡單的 demo app
  - local mode
+
 ### Result
 - 整理文件 75%
  - 簡單的 demo app --> 可以顯示即時的各種 type count

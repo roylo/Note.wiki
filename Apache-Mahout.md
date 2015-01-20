@@ -4,3 +4,4 @@
  - 裡面還包含怎麼在 Eclipse 使用 maven project, 很棒
 
 ## Reference
+- [Apache Mahout](http://mahout.apache.org/)

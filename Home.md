@@ -1,6 +1,7 @@
 # My Learning Note
 - [[Storm vs. Spark|Storm VS Spark]]
 - [[Storm Learning!|Storm Learning]]
+- [[Apache Mahout]]
 
 # Tool Doc
 - [[Redis 大全|Redis]]

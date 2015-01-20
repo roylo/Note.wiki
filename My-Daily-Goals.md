@@ -1,9 +1,25 @@
+# 2015-01-20 (二)
+### Goal
+- 大致上看完 recommander system, 做個簡單的筆記
+- 跟 YT 討論可能的應用, 思考系統架構做法
+- [DCD] 做出第一個 demo page
+ - load local file to draw line chart
+ - 點頭像進入另一個 view controller 
+
 # 2015-01-19 (一)
 ### Goal
 - 測試 ios app remove 沒有問題
 - deploy storm 上 cluster
 - demo app
  - 想一個主題, 可以幫助目前的 project
+
+### Result
+- 測試 ios app remove 的邏輯沒有發現 bug, 但是目前還無法理解 remove 的 tracking 為什麼會送
+- deploy storm 上 cluster 成功
+ - 必須使用 ubuntu 機器, jdk 用 1.7 版
+ - 接 kinesis 算完把資料塞到 redis 上成功
+- demo app
+ - 看 recommender 的書, 想想可以做的應用跟架構 ongoing
 
 # 2015-01-16 (五)
 ### Goal

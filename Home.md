@@ -7,3 +7,6 @@
 
 # Daily Journal
 - [[My Daily Goals|My Daily Goals]]
+
+# Other
+- [[Nice Quotes]]

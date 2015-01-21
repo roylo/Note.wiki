@@ -1,3 +1,11 @@
+# 2015-01-21 (三)
+### Goal
+- 看完 IBM 的 mahout 文件
+- 思考 recommender system 的做法, 如何 evaluate
+ - 畫一個 prototype 架構
+- [DCD] 畫出第一頁 ViewController
+- [DCD] fackbook 拉出朋友的資訊, 姓名, 大頭照
+
 # 2015-01-20 (二)
 ### Goal
 - 大致上看完 recommender system, 做個簡單的筆記

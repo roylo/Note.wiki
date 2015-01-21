@@ -1,10 +1,16 @@
 # 2015-01-20 (二)
 ### Goal
-- 大致上看完 recommander system, 做個簡單的筆記
+- 大致上看完 recommender system, 做個簡單的筆記
 - 跟 YT 討論可能的應用, 思考系統架構做法
 - [DCD] 做出第一個 demo page
  - load local file to draw line chart
  - 點頭像進入另一個 view controller 
+
+### Result
+- recommender system 大致上看過, 但沒做筆記
+- YT 說可以 study [[Apache Mahout]]
+- [DCD] 串 facebook API
+ - 可以拉到登入的 user 姓名, 大頭照
 
 # 2015-01-19 (一)
 ### Goal

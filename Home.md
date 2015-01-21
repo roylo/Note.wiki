@@ -2,6 +2,7 @@
 - [[Storm vs. Spark|Storm VS Spark]]
 - [[Storm Learning!|Storm Learning]]
 - [[Apache Mahout]]
+- [[Recommender System Note]]
 
 # Tool Doc
 - [[Redis 大全|Redis]]

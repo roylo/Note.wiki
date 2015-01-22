@@ -3,6 +3,7 @@
 - [[Storm Learning!|Storm Learning]]
 - [[Apache Mahout]]
 - [[Recommender System Note]]
+- [[JavaScript Promise]]
 
 # Tool Doc
 - [[Redis 大全|Redis]]

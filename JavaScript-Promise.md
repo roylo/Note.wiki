@@ -20,5 +20,8 @@ new Promise(function(resolve, reject) { ... });
 - 流程圖:  
 [[https://github.com/roylo/Note/blob/master/PromistNote/promises_flow.png]]
 
+## Methods
+- [Promise.resolve()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/resolve)
+
 ## Reference Link
 - [Promise Summary](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)

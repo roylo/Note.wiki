@@ -1,3 +1,11 @@
+# 2015-01-22 (四)
+### Goal
+- 看 simple workflow doc
+ - 匯出報表功能
+- [DCD] refactor 程式架構
+ - 設計程式架構
+ - 設計 vc transition 流程
+
 # 2015-01-21 (三)
 ### Goal
 - 看完 IBM 的 mahout 文件
@@ -5,6 +13,12 @@
  - 畫一個 prototype 架構
 - [DCD] 畫出第一頁 ViewController
 - [DCD] fackbook 拉出朋友的資訊, 姓名, 大頭照
+
+### Result
+- 先做一個 offline 的 recommender 架構
+- [DCD] 畫出 local 端的 line chart, 但還沒有 show 出體重資訊
+ - 縱軸?
+- [DCD] 先思考程式架構, facebook 如何拉出朋友?
 
 # 2015-01-20 (二)
 ### Goal

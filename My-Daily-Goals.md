@@ -1,3 +1,9 @@
+# 2015-01-26 (一)
+### Goal
+- 完成 item summary export 的功能
+- [DCD] 程式架構
+ - vc transition
+
 # 2015-01-22 (四)
 ### Goal
 - 看 simple workflow doc
@@ -5,6 +11,10 @@
 - [DCD] refactor 程式架構
  - 設計程式架構
  - 設計 vc transition 流程
+
+### Result
+- simple work flow 雛形
+- [DCD] pending.....
 
 # 2015-01-21 (三)
 ### Goal

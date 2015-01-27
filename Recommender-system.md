@@ -22,3 +22,6 @@ Need to survey and decide which solution is easy to implement and suitable for o
 1. 串接資料
 1. deploy 到 aws 機器上
 1. automation
+
+### Survey
+- [real-time-machine-learning](http://www.slideshare.net/VinothKumarKannan/real-time-machine-learning)

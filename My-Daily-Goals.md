@@ -1,8 +1,21 @@
+# 2015-01-27 (二)
+### Goal
+- 研讀 hadoop 文件
+- [CrystalExpress] 找出 animation 只有兩張不會播的原因
+
 # 2015-01-26 (一)
 ### Goal
 - 完成 item summary export 的功能
 - [DCD] 程式架構
  - vc transition
+
+### Results
+- 已完成 item summary export 功能
+ - review by YT
+ - already push code
+- [CrystalExpress] 修正 ios facebook 粉絲團問題
+ - 1.0.10 SDK, 已寄信給豐懇
+- [DCD] 太累 pending 中
 
 # 2015-01-22 (四)
 ### Goal

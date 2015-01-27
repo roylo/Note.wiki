@@ -1,7 +1,10 @@
 # 2015-01-27 (二)
 ### Goal
-- 研讀 hadoop 文件
+- 研讀 aws hadoop 文件
+- 找 YT 看後台還有沒有什麼可做的
 - [CrystalExpress] 找出 animation 只有兩張不會播的原因
+- [DCD] 程式架構
+ - vc transition
 
 # 2015-01-26 (一)
 ### Goal

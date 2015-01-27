@@ -5,6 +5,9 @@
 - [[Recommender System Note]]
 - [[JavaScript Promise]]
 
+# Projects
+- [[Recommender system]]
+
 # Tool Doc
 - [[Redis 大全|Redis]]
 

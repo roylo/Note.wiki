@@ -1,3 +1,12 @@
+# 2015-01-28 (三)
+### Goal
+- 完成 icook demo app
+ - 撰寫第一版 integration guide
+ - 等後台開發
+- [Recommender] 看完 spark training video
+ - 構思我們要怎麼做
+- [DCD] 有點進展 orz...
+
 # 2015-01-27 (二)
 ### Goal
 - 研讀 aws hadoop 文件
@@ -5,6 +14,15 @@
 - [CrystalExpress] 找出 animation 只有兩張不會播的原因
 - [DCD] 程式架構
  - vc transition
+
+### Result
+- 研究了 spark, 感覺更好更適合目前的技術
+ - 看 spark summit 2014 training 的影片 [75%]
+ - 很想要有點什麼 demo
+- [CrystalExpress]
+ - animation 沒有 bug, 純粹是看錯 ad
+ - 晚上開會說要先做 icook
+- [DCD] still pending...........
 
 # 2015-01-26 (一)
 ### Goal

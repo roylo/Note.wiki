@@ -1,3 +1,10 @@
+# 2015-01-29 (四)
+### Goal
+- [iCook] 完成 SDK 修改與 demo App 整合
+- [iCook] 完成 integration guide, 與 YT review?
+- [Recommender] 看完 spark training video 
+- [DCD] 完成登入判斷與實做
+
 # 2015-01-28 (三)
 ### Goal
 - 完成 icook demo app
@@ -6,6 +13,14 @@
 - [Recommender] 看完 spark training video
  - 構思我們要怎麼做
 - [DCD] 有點進展 orz...
+
+### Result
+- [iCook] 下午討論要修改的細節, 已修改部分
+ - 弄新的 demo app project & workspace
+ - 撰寫 integration guide
+ - 完成 demo app code, SDK 待改
+- [DCD] 開始撰寫 SDK
+ - 登入先用 file 來判斷
 
 # 2015-01-27 (二)
 ### Goal

@@ -4,6 +4,7 @@
 - [[Apache Mahout]]
 - [[Recommender System Note]]
 - [[JavaScript Promise]]
+- [[Spark Learning!]]
 
 # Projects
 - [[Recommender system]]

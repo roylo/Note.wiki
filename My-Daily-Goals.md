@@ -1,9 +1,25 @@
+# 2015-01-30 (五)
+### Goal
+- [iCook] 完成 demo app 整理, lib version
+ - 再 review 一次
+- [Recommender] 完成 spark training
+ - 看 Scala
+ - run example, 讀 code
+- [DCD] 完成登入判斷與實做
+
 # 2015-01-29 (四)
 ### Goal
 - [iCook] 完成 SDK 修改與 demo App 整合
 - [iCook] 完成 integration guide, 與 YT review?
 - [Recommender] 看完 spark training video 
 - [DCD] 完成登入判斷與實做
+
+### Result
+- [iCook] 完成 SDK 修改與 demo App 整合 source code version
+- [iCook] 完成 integration guide draft
+- [AppleDaily] 包新版給 Apollo, 原來少了 arch armv7s
+- [Recommender] 看完 spark training 3/4
+- [DCD] pending..... 發懶中
 
 # 2015-01-28 (三)
 ### Goal

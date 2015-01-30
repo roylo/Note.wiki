@@ -7,3 +7,4 @@
 ## Reference
 - [Spark summit 2014 training](http://spark-summit.org/2014/training)
  - introduction teaches pretty well
+- [Databricks Spark training](http://databricks.com/spark-training-resources)

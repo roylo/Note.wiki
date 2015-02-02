@@ -1,3 +1,11 @@
+# 2015-02-02 (一)
+### Goal
+- [CrystalExpress] iOS 與 Android每天的新增用戶數很接近，為何DAU差異這麼大？(ru ru j9 j9 )
+ - 只有 raw log, 要想辦法 parsing
+- [iCook] 完成 demo app 整理, lib version
+- [Recommender] 透過 spark 去 s3 拉 log parsing
+- [DCD] 登入判斷
+
 # 2015-01-30 (五)
 ### Goal
 - [iCook] 完成 demo app 整理, lib version
@@ -6,6 +14,12 @@
  - 看 Scala
  - run example, 讀 code
 - [DCD] 完成登入判斷與實做
+
+### Result
+- [iCook] not yet
+- [Recommender] 已看完 scala training
+ - 看了一些基本 scala 語法
+- [DCD] 登入 class 進度 + 20%
 
 # 2015-01-29 (四)
 ### Goal

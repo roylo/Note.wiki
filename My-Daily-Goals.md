@@ -1,3 +1,12 @@
+# 2015-02-03 (二)
+### Goal
+- [Recommender] 透過 spark 來看衰退率
+ - 再增加一台 worker 機器
+ - 增加 memory
+ - 熟悉 scala 語法
+- [iCook] 串 backend, 準備明天與 iCook 的串接工作
+- [DCD] 有進展
+
 # 2015-02-02 (一)
 ### Goal
 - [CrystalExpress] iOS 與 Android每天的新增用戶數很接近，為何DAU差異這麼大？(ru ru j9 j9 )
@@ -5,6 +14,14 @@
 - [iCook] 完成 demo app 整理, lib version
 - [Recommender] 透過 spark 去 s3 拉 log parsing
 - [DCD] 登入判斷
+
+### Result
+- [CrystalExpress] 先用 php parsing 過, 有初步的結果
+- [iCook] wait for backend
+- [Recommender]
+ - 在 local 端跑起 spark, 可以拉 s3 資料並做 json parsing
+ - 架了一組 spark cluster, 可以在遠端執行 spark 程式
+- [DCD] pending
 
 # 2015-01-30 (五)
 ### Goal

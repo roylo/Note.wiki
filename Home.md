@@ -14,6 +14,7 @@
 
 # Daily Journal
 - [[My Daily Goals|My Daily Goals]]
+- [[My Midterm Goals]]
 
 # Other
 - [[Nice Quotes]]

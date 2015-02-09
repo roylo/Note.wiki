@@ -1,3 +1,11 @@
+# 2015-02-09 (一)
+### Goal
+- [CrystalExpress] 用 pod 把第三方 lib 獨立出來
+ - 熟悉 pod 用法
+ - 整理一個新的 project
+ - 使用 xcode 6
+- [DCD] 有進展
+
 # 2015-02-03 (二)
 ### Goal
 - [Recommender] 透過 spark 來看衰退率

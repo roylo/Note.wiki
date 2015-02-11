@@ -13,7 +13,7 @@
 - [[Redis 大全|Redis]]
 
 # Daily Journal
-- [[My Daily Goals|My Daily Goals]]
+- [[My Daily Goals(Deprecate)|My Daily Goals]]
 - [[My Midterm Goals]]
 
 # Other

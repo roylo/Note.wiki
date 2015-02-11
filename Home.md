@@ -1,5 +1,6 @@
 ## Remind myself
 - 一次專注在一件事情上面, 專心才有效率
+- Be strong, be tough, trust yourself.
 
 # My Learning Note
 - [[Storm vs. Spark|Storm VS Spark]]

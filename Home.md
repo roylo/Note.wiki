@@ -22,3 +22,4 @@
 
 # Other
 - [[Nice Quotes]]
+- [[Ted talks]]
